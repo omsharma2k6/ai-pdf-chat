@@ -38,3 +38,14 @@ Thumbs.db
 # Uploaded PDF Storage
 backend/storage/pdfs/*
 !backend/storage/pdfs/.gitkeep
+
+# Qdrant Vector Storage
+backend/storage/qdrant/*
+!backend/storage/qdrant/.gitkeep
+
+# SQLite Local Storage
+backend/storage/*.db
+
+# Scratch Scripts & Diagnostics
+scratch/
+

@@ -1,0 +1,12 @@
+{
+  "name": "ai-pdf-chat-system",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
