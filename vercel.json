@@ -4,30 +4,6 @@
   "outputDirectory": "frontend/dist",
   "rewrites": [
     {
-      "source": "/health",
-      "destination": "/api/index.py"
-    },
-    {
-      "source": "/documents",
-      "destination": "/api/index.py"
-    },
-    {
-      "source": "/documents/:path*",
-      "destination": "/api/index.py"
-    },
-    {
-      "source": "/rag/:path*",
-      "destination": "/api/index.py"
-    },
-    {
-      "source": "/vectors/:path*",
-      "destination": "/api/index.py"
-    },
-    {
-      "source": "/llm/:path*",
-      "destination": "/api/index.py"
-    },
-    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
